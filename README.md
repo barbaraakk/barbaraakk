@@ -57,39 +57,6 @@
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
 
-<h2 align="center">Some of my Projects</h2>
-<p align="center">A collection of things I've built, explored and contributed to.</p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<strong>JLPT Study Lab</strong><br>
-Adaptive Japanese language learning and study tracking.<br>
-<sub>● Personal project</sub>
-<!-- Add real screenshot and project link here. -->
-</td>
-<td width="50%" valign="top">
-<strong>OBSIDIAN</strong><br>
-Personal archive dedicated to anime characters.<br>
-<sub>● Personal project</sub>
-<!-- Add real screenshot and project link here. -->
-</td>
-</tr><tr>
-<td width="50%" valign="top">
-<strong>NEXUS</strong><br>
-Personal development project.<br>
-<sub>● Personal project</sub>
-<!-- Add real screenshot and project link here. -->
-</td>
-<td width="50%" valign="top">
-<strong>BatteryHub</strong><br>
-Open source contributions to peripheral battery monitoring.<br>
-<sub>● Open source</sub>
-<!-- Add real screenshot and project link here. -->
-</td>
-</tr>
-</table>
-
 ## Interests & Hobbies
 
 - **Anime & Manga** — Stories and characters.
@@ -101,3 +68,4 @@ Open source contributions to peripheral battery monitoring.<br>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=500&amp;size=24&amp;duration=4000&amp;pause=300&amp;color=DDDDDD&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=false&amp;width=700&amp;height=48&amp;lines=Thanks+for+visiting%21+%28%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%EF%BC%81%29" alt="Thanks for visiting!" /></p>
 <p align="center"><img width="100%" src="./assets/wave-footer.svg" alt="" /></p>
+
