@@ -1,6 +1,6 @@
 <p align="center"><img width="100%" src="./assets/wave-header.svg" alt="" /></p>
 <p align="center"><img width="100%" src="./assets/header.png" alt="Bárbara Müller — Myura / ミュラ" /></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=500&amp;size=40&amp;duration=4000&amp;pause=300&amp;color=DDDDDD&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=false&amp;width=700&amp;height=100&amp;lines=Konnichiwa%21+%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%3BI+am+B%C3%A1rbara+M%C3%BCller+%28%E3%83%9F%E3%83%A5%E3%83%A9%29" alt="Konnichiwa! I am Bárbara Müller" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=500&amp;size=40&amp;duration=4000&amp;pause=300&amp;color=DDDDDD&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=true&amp;width=700&amp;height=100&amp;lines=Konnichiwa%21+%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%3BI+am+B%C3%A1rbara+M%C3%BCller+%28%E3%83%9F%E3%83%A5%E3%83%A9%29" alt="Konnichiwa! I am Bárbara Müller" /></p>
 <p align="center"><strong>IT Support Analyst · Automation · AI Enthusiast</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/barbaramullerdev/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
@@ -66,6 +66,6 @@
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=500&amp;size=24&amp;duration=4000&amp;pause=300&amp;color=DDDDDD&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=false&amp;width=700&amp;height=48&amp;lines=Thanks+for+visiting%21+%28%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%EF%BC%81%29" alt="Thanks for visiting!" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&amp;weight=500&amp;size=24&amp;duration=4000&amp;pause=300&amp;color=DDDDDD&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;repeat=true&amp;width=700&amp;height=48&amp;lines=Thanks+for+visiting%21+%28%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%EF%BC%81%29" alt="Thanks for visiting!" /></p>
 <p align="center"><img width="100%" src="./assets/wave-footer.svg" alt="" /></p>
 
