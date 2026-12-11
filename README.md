@@ -59,10 +59,11 @@
 
 ## Interests & Hobbies
 
-- **Anime & Manga** — Stories and characters.
-- **Gaming** — Games and virtual worlds.
-- **Japanese** — Language and culture.
-- **Technology** — Exploring new ideas and building projects.
+- **Anime & Manga** — Psychological thrillers and complex characters.
+- **Gaming** — RPGs, rhythm games and anime-style games.
+- **日本語** — Japanese language and culture.
+- **AI & Automation** — AI agents, orchestration and intelligent systems.
+- **Software Development** — Personal projects and open-source contributions.
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
 
