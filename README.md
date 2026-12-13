@@ -26,7 +26,7 @@
 <h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+  <img src="./assets/tech-stack.svg" width="80%" alt="Tech Stack" />
 </p>
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
