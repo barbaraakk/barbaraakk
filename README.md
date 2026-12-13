@@ -23,23 +23,11 @@
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
 
-## My Current Stack
+<h2 align="center">Tech stack</h2>
 
-**Programming & Data**
-
-![Python](https://img.shields.io/badge/Python-353535?style=flat-square&logoColor=white&logo=python) ![SQL](https://img.shields.io/badge/SQL-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOCIgcnk9IjMiLz48cGF0aCBkPSJNNCA1djE0YzAgNCAxNiA0IDE2IDBWNU00IDEyYzAgNCAxNiA0IDE2IDAiLz48L2c%2BPC9zdmc%2B) ![SQLite](https://img.shields.io/badge/SQLite-353535?style=flat-square&logoColor=white&logo=sqlite)
-
-**Automation & Integration**
-
-![REST APIs](https://img.shields.io/badge/REST%20APIs-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJtNyA2LTYgNiA2IDZtMTAtMTIgNiA2LTYgNk0xNCA0bC00IDE2Ii8%2BPC9nPjwvc3ZnPg%3D%3D) ![Power Apps](https://img.shields.io/badge/Power%20Apps-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNOSAxIDIwIDEyIDkgMjMgMSAxNWw1LTUtNS01eiIvPjxwYXRoIGZpbGw9IiNhYWEiIGQ9Im0xNSAzIDggOS04IDktNy05eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Im0xNSA4IDQgNC00IDQtNC00eiIvPjwvc3ZnPg%3D%3D) ![Power Automate](https://img.shields.io/badge/Power%20Automate-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMiAzaDEwbDggOS04IDlIMmw4LTl6Ii8%2BPHBhdGggZmlsbD0iI2FhYSIgZD0iTTEzIDNoNGw3IDktNyA5aC00bDgtOXoiLz48L3N2Zz4%3D) ![SharePoint](https://img.shields.io/badge/SharePoint-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48ZyBmaWxsPSIjZmZmIj48Y2lyY2xlIGN4PSIxNSIgY3k9IjciIHI9IjYiLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjE0IiByPSI1IiBmaWxsPSIjYWFhIi8%2BPGNpcmNsZSBjeD0iMTQiIGN5PSIxOSIgcj0iNCIgZmlsbD0iI2RkZCIvPjxyZWN0IHg9IjEiIHk9IjUiIHdpZHRoPSIxMyIgaGVpZ2h0PSIxNCIgcng9IjEiLz48L2c%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzUzNTM1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTEwIDlIN2MtMyAwLTMgMyAwIDNoMWMzIDAgMyAzIDAgM0g1Ii8%2BPC9zdmc%2B)
-
-**Systems & Productivity**
-
-![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTIgMSAyMiA2djEybC0xMCA1LTEwLTVWNnptMCA1TDcgOXY3bDUgMyA1LTNWOXoiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg%3D%3D) ![Excel](https://img.shields.io/badge/Excel-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cmVjdCB4PSI4IiB5PSIyIiB3aWR0aD0iMTQiIGhlaWdodD0iMjAiIHJ4PSIxIiBmaWxsPSIjZmZmIi8%2BPHBhdGggZD0iTTEyIDdoOG0tOCA1aDhtLTggNWg4bS00LTEydjE0IiBzdHJva2U9IiMzNTM1MzUiIHN0cm9rZS13aWR0aD0iMS4zIi8%2BPHJlY3QgeD0iMSIgeT0iNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI2FhYSIvPjxwYXRoIGQ9Im00IDkgNiA2bTAtNi02IDYiIHN0cm9rZT0iIzM1MzUzNSIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPC9zdmc%2B) ![Windows](https://img.shields.io/badge/Windows-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMiA0bDktMXY4SDJ6bTExLTEgOS0ydjEwaC05ek0yIDEzaDl2OGwtOS0xem0xMSAwaDl2MTBsLTktMnoiLz48L3N2Zz4%3D) ![Jira](https://img.shields.io/badge/Jira-353535?style=flat-square&logoColor=white&logo=jira)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-353535?style=flat-square&logoColor=white&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-353535?style=flat-square&logoColor=white&logo=github) ![VS Code](https://img.shields.io/badge/VS%20Code-353535?style=flat-square&logoColor=white&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTcgMSAyMyA0djE2bC02IDNMOCAxNWwtNCA0LTMtMyA1LTQtNS00IDMtMyA0IDR6TTE3IDdsLTYgNSA2IDV6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4%3D)
+<p align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack" />
+</p>
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
 
@@ -57,7 +45,6 @@
 - **AI Agents & Orchestration** — Exploring LangGraph and multi-agent systems.
 - **Process Automation** — Building practical solutions.
 - **Open Source** — Learning through contributions.
-- **日本語** — Currently studying Japanese.
 
 <p align="center">⋆｡°✩ ⋆｡°✩ ⋆｡°✩</p>
 
